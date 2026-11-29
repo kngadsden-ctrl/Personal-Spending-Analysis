@@ -42,5 +42,5 @@ These are the 8 main questions needed that help to analyze the data
 - The category that decreased the most was Groceries at an overall decrease of 53.2% from February to March. 
 7.	Are there any noticeable spending spikes during specific time periods?
 - Spending increased for Groceries category on 2/17, 2/23, and 3/16. This corresponds to large grocery delivery days 
-8.	How much could I save by reducing a category by 20%?
+8.	How much could be saved by reducing a category by 20%?
 - Reducing grocery spending by 20% would lower its share of total spending from 47% to approximately 42%.
